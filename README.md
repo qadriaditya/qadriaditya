@@ -2,10 +2,13 @@
 
 <div align="center">
 
-  <video width="95%" controls>
-    <source src="assets/Home-Page-Website.mp4" type="video/mp4" />
-    Your browser does not support the video tag.
-  </video>
+  <a href="https://qadriaditya.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="assets/Home-Page-Website.gif"
+      width="95%"
+      alt="Qadri Aditya Portfolio"
+    />
+  </a>
 
 <sub>Designed and developed by Qadri Aditya</sub>
 
