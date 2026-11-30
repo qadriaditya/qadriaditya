@@ -2,13 +2,10 @@
 
 <div align="center">
 
-  <a href="https://qadriaditya.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img
-      src="assets/Portofolio Modern Ungu Minimalis.png"
-      width="95%"
-      alt="Qadri Aditya Portfolio"
-    />
-  </a>
+  <video width="95%" controls>
+    <source src="assets/Home-Page-Website.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
 
 <sub>Designed and developed by Qadri Aditya</sub>
 
