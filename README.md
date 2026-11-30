@@ -1,4 +1,6 @@
-# 👋 Hey there, I'm Qadri Aditya!
+# 👋 Hey there, I'm Qadri Aditya! 
+
+<sub>CLICK HERE FOR MY PORTOFOLIO</sub>
 
 <div align="center">
 
@@ -10,7 +12,7 @@
     />
   </a>
 
-<sub>Designed and developed by Qadri Aditya</sub>
+<sub>Designed and developed by ME</sub>
 
 </div>
 
