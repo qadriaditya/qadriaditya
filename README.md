@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Qadri Aditya! 
 
-<sub>CLICK HERE FOR MY PORTOFOLIO</sub>
+<sub>      CLICK HERE FOR MY PORTOFOLIO</sub>
 
 <div align="center">
 
