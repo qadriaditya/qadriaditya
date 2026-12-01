@@ -22,34 +22,19 @@
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java" alt="Programming Languages" />
-</div>
+`HTML` `CSS` `JavaScript` `TypeScript` `Python` `Java`
 
 ### 🌐 Frontend Development
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend Technologies" />
-</div>
+`React` `Next.js` `Tailwind CSS` `Bootstrap` `Vite`
 
 ### ⚙️ Backend & Database
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,docker" alt="Backend Technologies" />
-</div>
+`Node.js` `Express.js` `MySQL` `MongoDB` `Docker`
 
 ### 🤖 Machine Learning & Data Science
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="Machine Learning Technologies" />
-</div>
+`Python` `TensorFlow` `OpenCV`
 
 ### 🎨 Design & Development Tools
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=figma,vscode,git,github,postman,linux" alt="Development Tools" />
-</div>
+`Figma` `VS Code` `Git` `GitHub` `Postman` `Linux`
 
 ---
 
