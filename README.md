@@ -1,4 +1,6 @@
-# 👋 Hey there, I'm Qadri Aditya!
+# Hey , I'm Qadri Aditya! 
+
+<sub>      CLICK HERE FOR MY PORTOFOLIO</sub>
 
 <div align="center">
 
@@ -10,63 +12,52 @@
     />
   </a>
 
-<sub>Designed and developed by Qadri Aditya</sub>
+<sub>Designed and developed by ME</sub>
 
 </div>
 
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Web+Developer;Machine+Learning+Enthusiast;UI%2FUX+Design+Explorer;Always+Learning+New+Things!" alt="Typing SVG" />
-
-  <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=qadriaditya&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-
-  <img src="https://img.shields.io/github/followers/qadriaditya?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
-
-<br/><br/>
-
-**Building ideas into reality, one line of code at a time.** 🚀
-
-</div>
 
 ---
+
 
 ## 🛠️ Tech Stack & Tools
 
-### 💻 Programming Languages
+### Programming Languages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java" alt="Programming Languages" />
-</div>
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### 🌐 Frontend Development
+### Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend Technologies" />
-</div>
+### Machine Learning & Data Science
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-### ⚙️ Backend & Database
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,docker" alt="Backend Technologies" />
-</div>
-
-### 🤖 Machine Learning & Data Science
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="Machine Learning Technologies" />
-</div>
-
-### 🎨 Design & Development Tools
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=figma,vscode,git,github,postman,linux" alt="Development Tools" />
-</div>
+### Design & Development Tools
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
-
-## 🌐 Let's Connect!
 
 <div align="center">
 
