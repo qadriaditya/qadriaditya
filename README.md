@@ -1,4 +1,4 @@
-# 👋 Hey there, I'm Qadri Aditya! 
+# Hey , I'm Qadri Aditya! 
 
 <sub>      CLICK HERE FOR MY PORTOFOLIO</sub>
 
